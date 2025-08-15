@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feedback</title>
+  <link rel="stylesheet" href="Feedback.css" />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <div class="left-header">
+      <h1>ToDo Master</h1>
+      <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="#">Notepad</a>
+      </nav>
+    </div>
+    <div class="right-header">
+    </div>
+  </header>
+
+  <!-- Feedback Button -->
+<section class="contact">
+  <h2>Got Feedback?</h2>
+  <p>We’d love to hear from you. Email: 
+    <a href="mailto:vivekkumar21850@gmail.com">vivekkumar21850@gmail.com</a>
+  </p>
+  <button class="feedback-btn" onclick="toggleFeedback(true)">Send Feedback</button>
+</section>
+
+<!-- Feedback Form Overlay -->
+<div id="feedbackOverlay" class="overlay">
+  <main class="feedback-container">
+    <button class="close-btn" onclick="toggleFeedback(false)">✖</button>
+    <h2>We value your feedback 💬</h2>
+    <form id="feedbackForm">
+      <input type="text" id="name" name="name" placeholder="Your Name" required />
+      <input type="email" id="email" name="email" placeholder="Your Email" required />
+      <textarea id="message" name="message" placeholder="Your Feedback" required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <p class="note">Your feedback helps us improve the app experience.</p>
+  </main>
+</div>
+
+
+  <footer class="footer">
+    <p>Developed by Vivek Kumar &copy; 2025. All rights reserved.</p>
+  </footer>
+
+  <script src="Feedback.js"></script>
+</body>
+</html>

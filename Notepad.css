@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9fbff;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* === Header Styling === */
+.top-header,
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 6%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.left-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.left-header h1 {
+  font-size: 2rem;
+  color: #3a82ee;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.left-header h1:hover {
+  color: #ea40a4;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: #3a82ee;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #f0f4ff;
+  color: #ea40a4;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Container alignment */
+.right-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Search bar styling */
+#search {
+    padding: 10px 14px;
+    width: 220px;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Placeholder style */
+#search::placeholder {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Hover effect */
+#search:hover {
+    border-color: #6c63ff;
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.2);
+}
+
+/* Focus effect */
+#search:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 4px 16px rgba(108, 99, 255, 0.3);
+    background: #fafaff;
+}
+
+
+/* === Main Content === */
+main {
+  padding: 2rem;
+}
+
+#addNoteBtn {
+  background: #3a82ee;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-right: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#addNoteBtn:hover {
+  background: #2d6bd6;
+  transform: scale(1.05);
+}
+
+#notesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+/* === Attractive Note Card Styles === */
+.note-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 1rem;
+  width: 320px;
+  min-height: 280px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.note-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(to right, #3a82ee, #ea40a4);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.note-card.dark {
+  background: #1e1e1e;
+  border: 1px solid #444;
+}
+
+.note-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #3a82ee;
+}
+
+body.dark .note-card h3 {
+  color: #90caf9;
+}
+
+.note-card textarea {
+  width: 100%;
+  height: 150px;
+  resize: vertical;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  font-family: inherit;
+  background: inherit;
+  color: inherit;
+  overflow-y: auto;
+  transition: border-color 0.2s;
+}
+
+.note-card textarea:focus {
+  border-color: #3a82ee;
+  outline: none;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* === Buttons inside card with equal spacing === */
+.note-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.note-buttons button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.note-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.download-btn {
+  background: #2ecc71;
+  color: white;
+}
+
+body.dark .note-card textarea {
+  border: 1px solid #555;
+}
+
+body.dark .note-buttons button {
+  color: white;
+}
+
+body.dark .delete-btn {
+  background: #c0392b;
+}
+
+body.dark .download-btn {
+  background: #27ae60;
+}
+
+/* === Footer === */
+footer {
+  margin-top: 12rem;
+  text-align: center;
+  padding: 1rem 0;
+  background-color: #3a82ee;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+  text-align: center;
+}

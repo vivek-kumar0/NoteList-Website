@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List Web Application</title>
+  <link rel="stylesheet" href="To-Do.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+ <!-- Header with Navbar -->
+<header class="header">
+  <div class="left-header">
+    <h1>ToDo Master</h1>
+    <nav class="nav-links">
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="#">Notepad</a>
+    </nav>
+  </div>
+  <div class="right-header">
+    <input type="text" id="search" placeholder="🔍 Search tasks..." />
+  </div>
+</header>
+
+  <main class="app">
+    <section class="greeting">
+      <h2 class="title">
+        What's up, <input type="text" id="name" placeholder="Name here" />
+      </h2>
+    </section>
+
+    <section class="create-todo">
+      <h3>CREATE A TODO</h3>
+      <form action="" id="new-todo-form">
+        <h4>What's on your todo list?</h4>
+        <div class="input-with-mic">
+          <input type="text" name="content" id="content" placeholder="e.g. make a video" />
+          <svg class="mic-icon" onclick="startVoice()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 14 0h-2zm-5 8a7 7 0 0 0 7-7h-2a5 5 0 0 1-10 0H5a7 7 0 0 0 7 7zm-1 1v3h2v-3h-2z"/>
+          </svg>
+        </div>
+
+        <h4>Pick a category</h4>
+        <div class="option">
+          <label>
+            <input type="radio" name="category" value="business" />
+            <span class="bubble business"></span>
+            <div>Business</div>
+          </label>
+
+          <label>
+            <input type="radio" name="category" value="personal" />
+            <span class="bubble personal"></span>
+            <div>Personal</div>
+          </label>
+        </div>
+
+        <h4>Pick a due date</h4>
+        <input type="date" name="dueDate" id="dueDate" />
+
+        <input type="submit" value="Add todo" />
+      </form>
+    </section>
+
+    <section class="todo-list">
+      <h3>TODO LIST</h3>
+      <div id="message" class="message"></div>
+      <div class="list" id="todo-list"></div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="todo-modal-overlay" id="modal-overlay">
+    <div class="todo-modal" id="modal-content">
+      <button class="close-btn" id="close-modal">X</button>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Developed by Vivek Kumar &copy; 2025. All rights reserved.</p>
+  </footer>
+
+  <script src="To-Do.js"></script>
+</body>
+</html>

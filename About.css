@@ -1,0 +1,264 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #f9fbff;
+  color: #333;
+}
+
+/* ========== Top Navigation Header ========== */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 6%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.left-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.left-header h1 {
+  font-size: 2rem;
+  color: #3a82ee;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.left-header h1:hover {
+  color: #ea40a4;
+}
+
+.nav-links a {
+  color: #3a82ee;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #f0f4ff;
+  height: 2rem;
+  color: #ea40a4;
+box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== About Header Section ========== */
+.about-header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(to right, #3a82ee, #ea40a4);
+  color: white;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* ========== General Layout ========== */
+section {
+  padding: 2rem 6%;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #3a82ee;
+}
+
+/* Overview */
+.overview p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Feature Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex: 1 1 200px;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #eaf3ff;
+}
+
+/* Profile */
+.profile {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.profile img {
+  border-radius: 50%;
+  width: 100px;
+  margin-bottom: 1rem;
+}
+
+/* Testimonials */
+.testimonials .quote {
+  background: #fff;
+  margin: 0.5rem 0;
+  padding: 1rem;
+  border-left: 4px solid #3a82ee;
+  border-radius: 6px;
+  font-style: italic;
+}
+
+/* FAQs */
+.accordion-item {
+  margin-bottom: 1rem;
+}
+
+.accordion-toggle {
+  width: 100%;
+  background: #3a82ee;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.accordion-toggle:hover {
+  background: #2d6bd6;
+}
+
+.accordion-content {
+  background: #f0f4ff;
+  padding: 0.8rem;
+  display: none;
+  margin-top: 0.3rem;
+  border-radius: 4px;
+}
+
+/* Contact Section */
+.contact a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ========== Feedback Button ========== */
+.feedback-btn {
+  background-color: #3a82ee;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+.feedback-btn:hover {
+  background-color: #2d6bd6;
+  transform: scale(1.05);
+}
+
+/* ========== Feedback Overlay ========== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Feedback Form */
+.feedback-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+  text-align: center;
+}
+
+.feedback-container input,
+.feedback-container textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.feedback-container button[type="submit"] {
+  background-color: #3a82ee;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.feedback-container .note {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 15px;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #3a82ee;
+  color: white;
+}

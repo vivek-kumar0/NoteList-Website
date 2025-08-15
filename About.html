@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | To-Do App</title>
+  <link rel="stylesheet" href="About.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header top-header">
+    <div class="left-header">
+      <h1>ToDo Master</h1>
+      <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Notepad.html">Notepad</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About Intro -->
+  <header class="header about-header">
+    <h1>About Our To-Do App</h1>
+    <p class="tagline">Organize your day like a pro ✨</p>
+  </header>
+
+  <!-- App Overview -->
+  <section class="overview">
+    <h2>Why This App?</h2>
+    <p>This To-Do App helps you manage your daily goals with speed, simplicity, and smart features. Whether you're a student, professional, or homemaker – it saves your time and boosts productivity.</p>
+  </section>
+
+  <!-- Core Features -->
+  <section class="features">
+    <h2>Core Features</h2>
+    <div class="cards">
+      <div class="card">📝 Add & Manage Tasks</div>
+      <div class="card">🔍 Smart Search (Text + Date)</div>
+      <div class="card">⏳ Auto Delete Empty Tasks</div>
+      <div class="card">🔔 Due Date Reminders</div>
+      <div class="card">🌗 Dark Mode</div>
+      <div class="card">🎤 Voice Input</div>
+      <div class="card">📋 Modal Popups</div>
+    </div>
+  </section>
+
+  <!-- Meet the Creator -->
+  <section class="team">
+    <h2>Meet the Creator</h2>
+    <div class="profile">
+      <img src="image/1(1).png" alt="Creator Photo" />
+      <h3>Vivek Kumar</h3>
+      <p>B.Tech IT Student | Passionate about building helpful web tools</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Users Say</h2>
+    <div class="quote">"Simple, clean, and incredibly effective!" – Priya S.</div>
+    <div class="quote">"Reminders and voice input are a blessing!" – Ankit T.</div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="faq">
+    <h2>FAQs</h2>
+    <div class="accordion">
+      <div class="accordion-item">
+        <button class="accordion-toggle">Is it free to use?</button>
+        <div class="accordion-content">Yes, it's completely free and lightweight.</div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-toggle">Can I use it on mobile?</button>
+        <div class="accordion-content">Yes, it's fully responsive and works on phones and tablets.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback Button -->
+  <section class="contact">
+    <h2>Got Feedback?</h2>
+    <p>We’d love to hear from you. Email: 
+      <a href="mailto:vivekkumar21850@gmail.com">vivekkumar21850@gmail.com</a>
+    </p>
+    <button class="feedback-btn" onclick="toggleFeedback(true)">Send Feedback</button>
+  </section>
+
+  <!-- Feedback Form Overlay -->
+  <div id="feedbackOverlay" class="overlay">
+    <main class="feedback-container">
+      <button class="close-btn" onclick="toggleFeedback(false)">✖</button>
+      <h2>We value your feedback 💬</h2>
+      <form id="feedbackForm" action="https://formspree.io/f/yourformid" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Feedback" required></textarea>
+        <button type="submit">Submit Feedback</button>
+      </form>
+      <p id="successMessage" style="display:none; color:green; margin-top:10px;">✅ Thank you! Your feedback has been sent.</p>
+      <p class="note">Your feedback helps us improve the app experience.</p>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">© 2025 To-Do App. Made with 💙</footer>
+
+  <!-- JavaScript -->
+ <script src="About.js"></script>
+</body>
+</html>
